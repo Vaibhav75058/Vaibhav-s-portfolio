@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Vaibhav Sharma | Portfolio</title>
+  <style>
+    /* Reset */
+    * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Poppins', sans-serif; }
+
+    body {
+      background: #f9f9f9;
+      color: #333;
+      line-height: 1.6;
+      transition: background 0.3s, color 0.3s;
+    }
+
+    /* Dark mode */
+    body.dark {
+      background: #121212;
+      color: #f1f1f1;
+    }
+
+    header {
+      background: linear-gradient(135deg, #007bff, #00c6ff);
+      color: #fff;
+      text-align: center;
+      padding: 3rem 1rem;
+      position: relative;
+    }
+
+    header h1 {
+      font-size: 2.5rem;
+      margin-bottom: 10px;
+    }
+
+    header p {
+      font-size: 1.2rem;
+    }
+
+    nav {
+      background: #222;
+      padding: 10px;
+      text-align: center;
+    }
+
+    nav a {
+      color: #fff;
+      margin: 0 15px;
+      text-decoration: none;
+      font-weight: bold;
+      transition: color 0.3s;
+    }
+
+    nav a:hover {
+      color: #00c6ff;
+    }
+
+    section {
+      padding: 40px 20px;
+      max-width: 1000px;
+      margin: auto;
+    }
+
+    h2 {
+      text-align: center;
+      margin-bottom: 20px;
+      color: #007bff;
+    }
+
+    body.dark h2 {
+      color: #00c6ff;
+    }
+
+    .skills, .projects {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+    }
+
+    .card {
+      background: #fff;
+      padding: 20px;
+      border-radius: 12px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+      text-align: center;
+      transition: transform 0.3s, background 0.3s, color 0.3s;
+    }
+
+    .card:hover {
+      transform: translateY(-5px);
+    }
+
+    body.dark .card {
+      background: #1e1e1e;
+      color: #f1f1f1;
+    }
+
+    .contact {
+      text-align: center;
+    }
+
+    footer {
+      background: #222;
+      color: #fff;
+      text-align: center;
+      padding: 15px;
+      margin-top: 30px;
+    }
+
+    button {
+      background: #007bff;
+      color: white;
+      padding: 10px 20px;
+      border: none;
+      border-radius: 6px;
+      cursor: pointer;
+      transition: background 0.3s;
+    }
+
+    button:hover {
+      background: #0056b3;
+    }
+
+    /* Dark Mode Button */
+    .toggle-btn {
+      position: absolute;
+      top: 15px;
+      right: 15px;
+      background: #fff;
+      color: #007bff;
+      padding: 8px 12px;
+      border-radius: 20px;
+      font-size: 14px;
+      cursor: pointer;
+      border: none;
+      transition: 0.3s;
+    }
+
+    body.dark .toggle-btn {
+      background: #333;
+      color: #00c6ff;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Header -->
+  <header>
+    <button class="toggle-btn" onclick="toggleTheme()">🌙 Dark Mode</button>
+    <h1>Hi, I'm Vaibhav Sharma 👋</h1>
+    <p>Engineer | Developer | Innovator</p>
+    <button onclick="downloadResume()">📄 Download Resume</button>
+  </header>
+
+  <!-- Navigation -->
+  <nav>
+    <a href="#about">About</a>
+    <a href="#skills">Skills</a>
+    <a href="#projects">Projects</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <!-- About Section -->
+  <section id="about">
+    <h2>About Me</h2>
+    <p>Hello! I’m Vaibhav Sharma, an MCA graduate passionate about technology, AI projects, and building modern web applications. I enjoy learning new tools and creating projects that can make a real difference. 🚀</p>
+  </section>
+
+  <!-- Skills Section -->
+  <section id="skills">
+    <h2>My Skills</h2>
+    <div class="skills">
+      <div class="card">Java</div>
+      <div class="card">JavaScript</div>
+      <div class="card">React</div>
+      <div class="card">Node.js</div>
+      <div class="card">SQL</div>
+      <div class="card">HTML/CSS</div>
+    </div>
+  </section>
+
+  <!-- Projects Section -->
+  <section id="projects">
+    <h2>My Projects</h2>
+    <div class="projects">
+      <div class="card">
+        <h3>AI Proctoring System</h3>
+        <p>Online exam system with face detection and cheating prevention.</p>
+      </div>
+      <div class="card">
+        <h3>Quiz Application</h3>
+        <p>MCQ-based quiz app with timer and scoring system.</p>
+      </div>
+      <div class="card">
+        <h3>Learning Management System</h3>
+        <p>Online platform for courses, assignments, and exams.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact">
+    <h2>Contact Me</h2>
+    <div class="contact">
+      <p>📧 Email: <a href="mailto:yourname@email.com">yourname@email.com</a></p>
+      <p>🔗 GitHub: <a href="https://github.com/" target="_blank">github.com/yourprofile</a></p>
+      <p>💼 LinkedIn: <a href="https://linkedin.com/" target="_blank">linkedin.com/in/yourprofile</a></p>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>© 2025 Vaibhav Sharma | All Rights Reserved</p>
+  </footer>
+
+  <script>
+    // Resume Download
+    function downloadResume() {
+      alert("Your resume will download here. (You can link a PDF file)");
+      // Example: window.location.href = "resume.pdf";
+    }
+
+    // Dark/Light Mode Toggle
+    function toggleTheme() {
+      document.body.classList.toggle("dark");
+
+      // Change button text
+      const btn = document.querySelector(".toggle-btn");
+      if (document.body.classList.contains("dark")) {
+        btn.textContent = "☀️ Light Mode";
+      } else {
+        btn.textContent = "🌙 Dark Mode";
+      }
+
+      // Save preference
+      localStorage.setItem("theme", document.body.classList.contains("dark") ? "dark" : "light");
+    }
+
+    // Load saved theme on page load
+    window.onload = () => {
+      if (localStorage.getItem("theme") === "dark") {
+        document.body.classList.add("dark");
+        document.querySelector(".toggle-btn").textContent = "☀️ Light Mode";
+      }
+    }
+  </script>
+</body>
+</html>

@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AI Online Quiz Platform Overview</title>
+ <link rel="shortcut icon" href="logo.png" type="image/x-icon">
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      line-height: 1.6;
+      background-image: linear-gradient(to right, rgb(191, 191, 239), rgb(173, 233, 194));
+      color: #333;
+    }
+    .container {
+      width: 90%;
+      max-width: 1000px;
+      margin: auto;
+      padding: 20px;
+    }
+    .container p{
+      font-size: 22px;
+    }
+    ul li{
+         font-size: 20px;
+    }
+    h1, h2 {
+      color: #222;
+    }
+    .screenshots {
+  display: flex;
+  flex-direction: column; /* Stack items vertically */
+  gap: 20px;
+  margin: 20px 0;
+  align-items: center; /* Optional: center images horizontally */
+}
+
+.screenshots img {
+  width: 1000px;
+  border-radius: 18px;
+  box-shadow: 0px 8px 20px rgba(0,0,0,0.1);
+}
+
+    .btn {
+      display: inline-block;
+      padding: 12px 24px;
+      background: linear-gradient(90deg, #6a5acd, #00c6ff);
+      color: #fff;
+      text-decoration: none;
+      border-radius: 8px;
+      font-weight: bold;
+      transition: 0.3s;
+    }
+    .btn:hover {
+      transform: scale(1.05);
+      background: linear-gradient(90deg, #00c6ff, #6a5acd);
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+    <h1>📌 AI-Based Online Quiz Platform – Overview</h1>
+    <a class="button" href="index.html"><button>Back</button></a>
+    <h2>🔹 About the Project</h2>
+    <p>
+      The <strong>AI-Based Online Quiz Platform</strong> is a web application built to conduct secure
+      online quizzes with advanced proctoring features. It uses <strong>face detection, movement tracking,
+      and noise monitoring</strong> to ensure that participants follow exam guidelines.
+    </p>
+    <p>
+      This project showcases my skills in <strong>React.js, Node.js, and AI libraries</strong> like
+      <strong>face-api.js</strong>, with a focus on building a real-world, exam-friendly solution.
+    </p>
+
+    <h2>🔹 Key Features</h2>
+    <ul>
+      <li>✅ User Login & Authentication</li>
+      <li>✅ MCQ-based Quiz with Timer & Auto-Submit</li>
+      <li>✅ Face Detection (ensures only one face is visible)</li>
+      <li>✅ Tab-Switch Detection (warns & auto-submits after 3 attempts)</li>
+      <li>✅ Noise/Microphone Monitoring (warns if user is talking)</li>
+      <li>✅ Movement Tracking (auto-submit if user leaves the camera)</li>
+      <li>✅ Admin Report with Screenshots & Cheating Reason</li>
+    </ul>
+
+    <h2>🔹 Tech Stack Used</h2>
+    <ul>
+      <li>Frontend: React.js (UI, quiz pages, proctoring alerts)</li>
+      <li>Backend: Node.js + Express.js</li>
+      <li>Database: MongoDB</li>
+      <li>AI: face-api.js, Web Speech API (noise detection)</li>
+    </ul>
+
+    <h2>🔹 Project Screenshots</h2>
+    <div class="screenshots">
+      <img src="quiz1.png" alt="Quiz Platform Homepage"><br>
+      <img src="quize2.png" alt="Face Detection in Quiz"><br>
+      <img src="quize3.png" alt="Result Page Screenshot">
+    </div>
+
+    <h2>🔹 Future Improvements</h2>
+    <ul>
+      <li>📱 Mobile app version (React Native)</li>
+      <li>📊 Detailed analytics dashboard for admin</li>
+      <li>📧 Email & SMS notification system</li>
+    </ul>
+
+    <div>
+      <a href="https://github.com/YourGitHub/quiz-platform" target="_blank" class="btn">
+        🔗 View Source Code
+      </a>
+    </div>
+  </div>
+
+</body>
+</html>

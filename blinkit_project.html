@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Blinkit Clone Project Overview</title>
+  <link rel="shortcut icon" href="logo.png" type="image/x-icon">
+  <style>
+    body {
+      font-family: "Roboto", sans-serif;
+      margin: 0;
+      padding: 0;
+      line-height: 1.6;
+      background-image: linear-gradient(to right, rgb(191, 191, 239), rgb(173, 233, 194));
+      color: #333;
+    }
+    .container {
+      width: 90%;
+      max-width: 1000px;
+      margin: auto;
+      padding: 20px;
+    }
+    h1, h2 {
+      color: #222;
+    }
+    /* .screenshots {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 20px;
+      margin: 20px 0;
+    }
+    .screenshots img {
+      width: 100%;
+      border-radius: 10px;
+      box-shadow: 0px 4px 12px rgba(0,0,0,0.1);
+    } */
+     .screenshots {
+  display: flex;
+  flex-direction: column; /* Stack items vertically */
+  gap: 20px;
+  margin: 20px 0;
+  align-items: center; /* Optional: center images horizontally */
+}
+
+.screenshots img {
+  width: 1000px;
+  border-radius: 18px;
+  box-shadow: 0px 8px 20px rgba(0,0,0,0.1);
+}
+
+    .btn {
+      display: inline-block;
+      padding: 12px 24px;
+      background: linear-gradient(90deg, #6a5acd, #00c6ff);
+      color: #fff;
+      text-decoration: none;
+      border-radius: 8px;
+      font-weight: bold;
+      transition: 0.3s;
+    }
+    .btn:hover {
+      transform: scale(1.05);
+      background: linear-gradient(90deg, #00c6ff, #6a5acd);
+    }
+    .container p{
+        font-size: 20px;
+    }
+    ul li{
+         font-size: 20px;
+    }
+    .container .button{
+      background-color: rgb(41, 41, 202);
+      color: white;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+    <h1>📌 Blinkit Clone Project – Overview</h1>
+    <a class="button" href="index.html"><button>Back</button></a>
+    <h2 >🔹 About the Project</h2>
+    <p>
+      The <strong>Blinkit Clone Project</strong> is a front-end web development project that replicates the
+      core UI/UX of the Blinkit online grocery delivery platform. It showcases my skills in
+      <strong>HTML, CSS, and JavaScript</strong>, focusing on a clean and responsive design.
+    </p>
+    <p>
+      The project demonstrates features like a homepage with product categories, a search bar,
+      product listings with images and prices, and a responsive layout that works on both desktop
+      and mobile devices.
+    </p>
+
+    <h2>🔹 Tech Stack Used</h2>
+    <ul>
+      <li>HTML5 – For page structure</li>
+      <li>CSS3 (Flexbox, Grid, Media Queries) – For styling and responsiveness</li>
+      <li>JavaScript – For interactivity (buttons, cart, etc.)</li>
+    </ul>
+
+    <h2>🔹 Project Screenshots</h2>
+    <div class="screenshots">
+      <img src="blikit.png" alt="Blinkit Clone Homepage">
+      <img src="blinkit2.png" alt="Blinkit Clone Product Page">
+     
+    </div>
+
+    <h2>🔹 Future Improvements</h2>
+    <ul>
+      <li>User login & authentication</li>
+      <li>Shopping cart & checkout system</li>
+      <li>Backend integration with Node.js + MongoDB</li>
+    </ul>
+
+    <div>
+      <a href="https://github.com/YourGitHub/blinkit-clone" target="_blank" class="btn">
+        🔗 View Source Code
+      </a>
+    </div>
+  </div>
+
+</body>
+</html>
